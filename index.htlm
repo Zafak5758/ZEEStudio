@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zee Studio - Professional Design & Video Editing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .font-luxury { font-family: 'Playfair Display', serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .promo-badge { background: linear-gradient(45deg, #ef4444, #f87171); }
+        .wa-float { position: fixed; bottom: 20px; right: 20px; z-index: 100; transition: transform 0.3s; }
+        .wa-float:hover { transform: scale(1.1); }
+        
+        .portfolio-container { 
+            transition: transform 0.3s ease; 
+            overflow: hidden; 
+            border-radius: 1.5rem; 
+            border: 1px solid #e5e7eb; 
+            background: white; 
+            padding: 1rem; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+            height: 100%; 
+        }
+        .portfolio-container:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); 
+        }
+        .portfolio-img {
+            border-radius: 1rem;
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Tombol WhatsApp Melayang -->
+    <a href="https://wa.me/628997905758" target="_blank" class="wa-float bg-green-500 text-white p-4 rounded-full shadow-2xl flex items-center justify-center">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-600">Zee<span class="text-gray-800">Studio</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#video" class="hover:text-blue-600 px-3 py-2 font-medium">Video</a>
+                        <a href="#sosmed" class="hover:text-blue-600 px-3 py-2 font-medium">Sosmed</a>
+                        <a href="#flyer" class="hover:text-blue-600 px-3 py-2 font-medium">Flyer</a>
+                        <a href="#brosur" class="hover:text-blue-600 px-3 py-2 font-medium">Brosur</a>
+                        <a href="https://wa.me/628997905758" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Hubungi Kami</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-blue-50 to-white px-4 text-center">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6">
+                Visual Berkelas untuk <br><span class="text-blue-600">Masa Depan Bisnis Anda</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-10 max-w-2xl mx-auto">
+                Zee Studio menghadirkan layanan editing video and desain grafis premium dengan harga yang kompetitif. Tingkatkan profesionalisme brand Anda hari ini.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#sosmed" class="px-8 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:shadow-lg transition">Daftar Paket</a>
+                <a href="https://wa.me/628997905758" class="px-8 py-3 bg-white text-blue-600 border border-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition">Konsultasi WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Jasa Edit Video -->
+    <section id="video" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">1. Jasa Edit Video</h2>
+                <p class="text-gray-500">Transformasi rekaman Anda menjadi konten yang memikat</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Paket Video -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 flex flex-col hover:shadow-xl transition">
+                    <h3 class="text-xl font-bold mb-2">Paket Hemat</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 150.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 95.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow text-sm">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Durasi s/d 60 Detik</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Full HD (1080p)</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Subtitle Sederhana</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> 1x Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758?text=Halo%20Zee%20Studio,%20saya%20tertarik%20dengan%20Paket%20Hemat%20Edit%20Video" class="w-full py-3 text-center bg-gray-100 hover:bg-blue-600 hover:text-white rounded-lg font-semibold transition">Pesan Sekarang</a>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg border-2 border-blue-500 p-8 flex flex-col transform md:-translate-y-4 relative">
+                    <div class="absolute top-0 right-0 promo-badge text-white px-3 py-1 rounded-bl-lg text-xs font-bold uppercase tracking-wider">Populer</div>
+                    <h3 class="text-xl font-bold mb-2">Paket Medium</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 350.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 245.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow text-sm">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Durasi s/d 3 Menit</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Subtitle Animasi</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> 3x Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758?text=Halo%20Zee%20Studio,%20saya%20tertarik%20dengan%20Paket%20Medium%20Edit%20Video" class="w-full py-3 text-center bg-blue-600 text-white rounded-lg font-semibold shadow-md hover:bg-blue-700 transition">Pesan Sekarang</a>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 flex flex-col hover:shadow-xl transition">
+                    <h3 class="text-xl font-bold mb-2">Paket Pro</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 750.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 495.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow text-sm">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Durasi s/d 10 Menit</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Kualitas 4K / Ultra HD</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Unlimited Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758?text=Halo%20Zee%20Studio,%20saya%20tertarik%20dengan%20Paket%20Pro%20Edit%20Video" class="w-full py-3 text-center bg-gray-100 hover:bg-blue-600 hover:text-white rounded-lg font-semibold transition">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Design Sosmed & Portfolio -->
+    <section id="sosmed" class="py-20 px-4 bg-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">2. Jasa Design Feed Instagram (Kontrak)</h2>
+                <p class="text-gray-500">Optimalkan visual media sosial Anda setiap hari</p>
+            </div>
+
+            <!-- Tabel Paket Kontrak Sosmed -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+                <div class="bg-white rounded-2xl p-8 flex flex-col shadow-sm">
+                    <h3 class="text-xl font-bold mb-2">Paket Hemat (12 Hari)</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 900.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 650.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 mb-8 text-sm flex-grow">
+                        <li><b>12 Konten Total</b></li>
+                        <li>Caption & Hashtag</li>
+                        <li>Gratis Posting IG</li>
+                        <li>3x Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758" class="w-full py-3 text-center border-2 border-blue-600 text-blue-600 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition">Pilih Paket</a>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 flex flex-col shadow-lg border-2 border-blue-500 text-sm">
+                    <h3 class="text-xl font-bold mb-2">Paket Medium (1 Bulan)</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 2.000.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 1.400.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 mb-8 flex-grow">
+                        <li><b>26 Konten Total</b></li>
+                        <li>3 Video Reels & Stories</li>
+                        <li>Ada Report Bulanan</li>
+                        <li>6x Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758" class="w-full py-3 text-center bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">Pesan Sekarang</a>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 flex flex-col shadow-sm text-sm">
+                    <h3 class="text-xl font-bold mb-2">Paket Pro (2 Bulan)</h3>
+                    <div class="mb-4">
+                        <span class="text-gray-400 line-through text-sm">Rp 4.000.000</span>
+                        <div class="text-3xl font-bold text-blue-600">Rp 2.800.000</div>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 mb-8 flex-grow">
+                        <li><b>60 Konten Total</b></li>
+                        <li>6 Video Reels & 30 Stories</li>
+                        <li>Report & File Mentah</li>
+                        <li>Unlimited Revisi</li>
+                    </ul>
+                    <a href="https://wa.me/628997905758" class="w-full py-3 text-center border-2 border-blue-600 text-blue-600 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition">Pilih Paket</a>
+                </div>
+            </div>
+
+            <!-- Portfolio Utama (Client) -->
+            <div class="text-center mt-20 mb-10">
+                <h3 class="text-3xl font-bold mb-2 font-luxury">(Client)</h3>
+                <p class="text-gray-500 font-medium">Desain asli dari pengerjaan proyek klien Zee Studio</p>
+            </div>
+
+            <div class="max-w-6xl mx-auto">
+                <!-- Grid diubah menjadi 2 kolom di layar medium ke atas untuk mengimbangi tinggi gambar -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    
+                    <!-- Kolom Kiri: Menampung Feeds Panjang (IMG-1429.png) yang berdiri sendiri -->
+                    <div class="space-y-8">
+                        <!-- Desain Feeds Panjang (IMG-1429.png) -->
+                        <div class="portfolio-container">
+                            <img src="https://i.ibb.co.com/MD5nTWM7/IMG-1429.png" alt="Feeds Design Zee Studio 2" class="portfolio-img shadow-lg">
+                            <div class="mt-4 text-center">
+                                <p class="text-blue-600 font-bold italic text-lg">Feeds</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Menampung Feeds (IMG-1387.jpg) di atas dan Story (IMG-1388.jpg) di bawah -->
+                    <div class="space-y-8">
+                        <!-- Desain Feeds (IMG-1387.jpg) -->
+                        <div class="portfolio-container">
+                            <img src="https://i.ibb.co.com/20Xp0C8m/IMG-1387.jpg" alt="Feeds Design Zee Studio 1" class="portfolio-img shadow-lg">
+                            <div class="mt-4 text-center">
+                                <p class="text-blue-600 font-bold italic text-lg">Feeds</p>
+                            </div>
+                        </div>
+
+                        <!-- Desain Story (IMG-1388.jpg) -->
+                        <div class="portfolio-container">
+                            <img src="https://i.ibb.co.com/qFyg7DKW/IMG-1388.jpg" alt="Story Design Zee Studio 1" class="portfolio-img shadow-lg">
+                            <div class="mt-4 text-center">
+                                <p class="text-blue-600 font-bold italic text-lg">Story</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Flyer & Brosur -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+            
+            <!-- Bagian Jasa Flyer & Portofolio Flyer -->
+            <div id="flyer" class="flex flex-col justify-between">
+                <div>
+                    <h2 class="text-3xl font-bold mb-8">3. Jasa Pembuatan Flyer</h2>
+                    <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm mb-8">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-gray-50 text-xs sm:text-sm">
+                                <tr>
+                                    <th class="p-4 border-b">Fitur</th>
+                                    <th class="p-4 border-b">Hemat</th>
+                                    <th class="p-4 border-b">Medium</th>
+                                    <th class="p-4 border-b text-blue-600">Pro</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-xs sm:text-sm">
+                                <tr><td class="p-4 border-b font-medium">Jenis Desain</td><td class="p-4 border-b">1</td><td class="p-4 border-b">2</td><td class="p-4 border-b">3</td></tr>
+                                <tr><td class="p-4 border-b font-medium text-red-500">Promo</td><td class="p-4 border-b font-bold text-red-500">35rb</td><td class="p-4 border-b font-bold text-red-500">50rb</td><td class="p-4 border-b font-bold text-red-500">75rb</td></tr>
+                                <tr><td class="p-4 border-b font-medium">Ide Konten</td><td class="p-4 border-b">Ya</td><td class="p-4 border-b">Ya</td><td class="p-4 border-b">Ya</td></tr>
+                                <tr><td class="p-4 border-b font-medium">Revisi</td><td class="p-4 border-b">1</td><td class="p-4 border-b">4</td><td class="p-4 border-b font-bold">6</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Portofolio Flyer -->
+                <div class="portfolio-container mt-2">
+                    <img src="https://i.ibb.co.com/NgWxh59c/Untitled-design.png" alt="Flyer Zee Studio" class="portfolio-img shadow-md">
+                    <div class="mt-4 text-center">
+                        <p class="text-blue-600 font-bold italic text-lg">Flyer</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bagian Jasa Brosur & Portofolio Brosur -->
+            <div id="brosur" class="flex flex-col justify-between">
+                <div>
+                    <h2 class="text-3xl font-bold mb-8">4. Jasa Pembuatan Brosur</h2>
+                    <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm mb-8">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-gray-50 text-xs sm:text-sm">
+                                <tr>
+                                    <th class="p-4 border-b">Fitur</th>
+                                    <th class="p-4 border-b">Hemat</th>
+                                    <th class="p-4 border-b">Medium</th>
+                                    <th class="p-4 border-b text-blue-600">Pro</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-xs sm:text-sm">
+                                <tr><td class="p-4 border-b font-medium">Tampilan</td><td class="p-4 border-b">1 Bag</td><td class="p-4 border-b">2 Bag</td><td class="p-4 border-b">3 Bag</td></tr>
+                                <tr><td class="p-4 border-b font-medium">Desain</td><td class="p-4 border-b">Logo</td><td class="p-4 border-b">Minimalis</td><td class="p-4 border-b">Full</td></tr>
+                                <tr><td class="p-4 border-b font-medium text-red-500">Promo</td><td class="p-4 border-b font-bold text-red-500">35rb</td><td class="p-4 border-b font-bold text-red-500">50rb</td><td class="p-4 border-b font-bold text-red-500">75rb</td></tr>
+                                <tr><td class="p-4 border-b font-medium">Revisi</td><td class="p-4 border-b">1</td><td class="p-4 border-b">2</td><td class="p-4 border-b">3</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Portofolio Brosur -->
+                <div class="portfolio-container mt-2">
+                    <img src="https://i.ibb.co.com/zTZCqpQf/96-B6-B8-E9-6-CC8-4-DA8-9-B6-D-C50-B7062065-F.png" alt="Brosur Zee Studio" class="portfolio-img shadow-md">
+                    <div class="mt-4 text-center">
+                        <p class="text-blue-600 font-bold italic text-lg">Brosur</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-600 text-white text-center px-4">
+        <h2 class="text-3xl font-bold mb-6">Siap Menghidupkan Brand Anda?</h2>
+        <p class="mb-10 text-blue-100 max-w-xl mx-auto">Klik tombol di bawah ini untuk konsultasi langsung dengan desainer profesional kami.</p>
+        <a href="https://wa.me/628997905758" class="inline-block px-10 py-4 bg-white text-blue-600 rounded-full font-bold text-lg hover:shadow-2xl transition hover:scale-105">
+            <i class="fab fa-whatsapp mr-2"></i> Chat Via WhatsApp
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-gray-200 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-gray-500 text-sm">© 2024 Zee Studio. Berdedikasi untuk kualitas visual terbaik.</p>
+            <div class="mt-4 flex justify-center space-x-6 text-gray-400">
+                <a href="#" class="hover:text-blue-600"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-blue-600"><i class="fab fa-tiktok text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
